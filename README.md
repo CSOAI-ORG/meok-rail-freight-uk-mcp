@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-rail-freight-uk-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-rail-freight-uk-mcp.html)
 
 # meok-rail-freight-uk-mcp
 
@@ -81,7 +80,6 @@ meok-rail-freight-uk-mcp
 ## License
 
 MIT (c) 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
-
 
 <!-- GEO-FOOTER:v1 -->
 
