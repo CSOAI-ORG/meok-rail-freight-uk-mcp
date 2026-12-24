@@ -1,6 +1,6 @@
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from server import (
+from meok_rail_freight_uk_mcp.server import (
     check_orr_licence_compliance,
     check_railway_interoperability_directive,
     check_tsi_loc_pas_freight,
@@ -311,7 +311,7 @@ def test_attestation_signed_with_secret():
     os.environ["MEOK_HMAC_SECRET"] = "test-secret-rail"
     # Reload module so it picks up the secret
     import importlib
-    import server as srv
+    from meok_rail_freight_uk_mcp import server as srv
     importlib.reload(srv)
     fn = srv.check_orr_licence_compliance
     fn = fn.fn if hasattr(fn, "fn") else fn
