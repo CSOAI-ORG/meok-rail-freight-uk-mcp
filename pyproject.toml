@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meok-rail-freight-uk-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "UK rail freight compliance — ORR licensing, ROGS safety certificate, Railway Interoperability Regulations 2011, TSI LOC&PAS/WAG, RID dangerous goods, ORR 14 Major Issues inspection prep, Network Rail capacity access. By MEOK AI Labs."
 readme = "README.md"
 license = { text = "MIT" }
@@ -24,10 +24,10 @@ Homepage = "https://haulage.app"
 Repository = "https://github.com/CSOAI-ORG/meok-rail-freight-uk-mcp"
 
 [project.scripts]
-meok-rail-freight-uk-mcp = "server:main"
+meok-rail-freight-uk-mcp = "meok_rail_freight_uk_mcp.server:main"
 
 [tool.setuptools]
-py-modules = ["server"]
+packages = ["meok_rail_freight_uk_mcp"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
